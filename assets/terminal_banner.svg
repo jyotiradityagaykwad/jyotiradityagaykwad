@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="jyotiraditya@csm research terminal">
+  <defs>
+    <linearGradient id="hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Terminal frame -->
+  <rect x="0" y="0" width="1200" height="390" rx="12" fill="#07101c" stroke="#1e3a5f" stroke-width="1.5"/>
+  <path d="M 12 0 H 1188 A 12 12 0 0 1 1200 12 V 42 H 0 V 12 A 12 12 0 0 1 12 0 Z" fill="url(#hdr)"/>
+  <line x1="0" y1="42" x2="1200" y2="42" stroke="#1e3a5f" stroke-width="1"/>
+  <rect x="0" y="387" width="1200" height="3" fill="url(#bar)"/>
+
+  <!-- Window controls -->
+  <circle cx="24" cy="21" r="6" fill="#ef4444" fill-opacity="0.85"/>
+  <circle cx="44" cy="21" r="6" fill="#f59e0b" fill-opacity="0.85"/>
+  <circle cx="64" cy="21" r="6" fill="#10b981" fill-opacity="0.85"/>
+  <text x="600" y="26" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">jyotiraditya@csm: ~/research  —  zsh</text>
+
+  <!-- Terminal content -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">
+    <!-- whoami -->
+    <text x="34" y="82" fill="#22d3ee">┌──(</text>
+    <text x="72" y="82" fill="#34d399" font-weight="700">jyotiraditya@csm</text>
+    <text x="226" y="82" fill="#22d3ee">)-[</text>
+    <text x="256" y="82" fill="#e2e8f0">~/research</text>
+    <text x="352" y="82" fill="#22d3ee">]</text>
+    <text x="34" y="106" fill="#22d3ee">└─$</text>
+    <text x="74" y="106" fill="#f8fafc">whoami</text>
+
+    <text x="34" y="138" fill="#f8fafc" font-size="22" font-weight="700">Jyotiraditya Gaykwad</text>
+    <text x="34" y="164" fill="#94a3b8" font-size="15">Founder, Cyber Shadow Matrix (MSME UDYAM-MH-14-0198649)  |  Independent Cybersecurity Researcher &amp; Trainer</text>
+
+    <!-- ls arsenal -->
+    <text x="34" y="204" fill="#22d3ee">┌──(</text>
+    <text x="72" y="204" fill="#34d399" font-weight="700">jyotiraditya@csm</text>
+    <text x="226" y="204" fill="#22d3ee">)-[</text>
+    <text x="256" y="204" fill="#e2e8f0">~/arsenal</text>
+    <text x="344" y="204" fill="#22d3ee">]</text>
+    <text x="34" y="228" fill="#22d3ee">└─$</text>
+    <text x="74" y="228" fill="#f8fafc">ls -1 --classify</text>
+
+    <text x="34" y="258" fill="#67e8f9">golden-hour-mule-reconstruction/</text>
+    <text x="412" y="258" fill="#6ee7b7">v3.3.2</text>
+    <text x="515" y="258" fill="#94a3b8">UPI fraud benchmark, Smart-Freeze triage &amp; Ed25519 RFC 6962 DFIR</text>
+
+    <text x="34" y="282" fill="#67e8f9">ciphervault/</text>
+    <text x="412" y="282" fill="#6ee7b7">v2.1.0</text>
+    <text x="515" y="282" fill="#94a3b8">Hybrid post-quantum vault (ML-KEM-768 + ML-DSA-65 + AES-256-GCM)</text>
+
+    <text x="34" y="306" fill="#67e8f9">pq-cbom-scanner/</text>
+    <text x="412" y="306" fill="#6ee7b7">v1.0.0</text>
+    <text x="515" y="306" fill="#94a3b8">Kali PQC inventory CLI -&gt; CycloneDX 1.6 CBOM &amp; SARIF 2.1.0</text>
+
+    <text x="34" y="330" fill="#67e8f9">trace-p0/</text>
+    <text x="412" y="330" fill="#6ee7b7">v1.0.1</text>
+    <text x="515" y="330" fill="#94a3b8">Android image lineage DFIR CLI (P0 -&gt; P1 -&gt; P2 -&gt; P3) &amp; roadmaps</text>
+
+    <!-- status -->
+    <text x="34" y="366" fill="#22d3ee">└─$</text>
+    <text x="74" y="366" fill="#34d399">[ACTIVE]</text>
+    <text x="164" y="366" fill="#cbd5e1">Pune / Faizpur, India   ·   ORCID 0009-0004-2679-378X   ·   doi:10.5281/zenodo.25459198</text>
+    <rect x="1032" y="352" width="9" height="17" fill="#22d3ee"/>
+  </g>
+</svg>
