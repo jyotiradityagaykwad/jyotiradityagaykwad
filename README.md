@@ -39,6 +39,7 @@
 | [**`ciphervault`**](https://github.com/jyotiradityagaykwad/ciphervault) | `v2.1.0` | Offline hybrid post-quantum file vault (`CVLT2`): `X25519 + ML-KEM-768` (FIPS 203), `Ed25519 + ML-DSA-65` (FIPS 204), `AES-256-GCM`, multi-recipient wrap & tamper-evident audit logs | Python, OpenSSL 3.5+ |
 | [**`pq-cbom-scanner`**](https://github.com/jyotiradityagaykwad/pq-cbom-scanner) | `v1.0.0` | Kali-native PQC inventory CLI scanning source/configs, X.509 bundles, OpenSSH public keys & authorized TLS endpoints to CycloneDX 1.6 CBOM & SARIF 2.1.0 | Python, `cryptography` |
 | [**`trace-p0`**](https://github.com/jyotiradityagaykwad/trace-p0) | `v1.0.1` | Kali-native Android DFIR CLI reconstructing probable local image lineage (`P0 -> P1 -> P2 -> P3`), evidence-driven roadmaps & Ed25519 RFC 6962 sealed reports | Python, Pillow, NumPy |
+| [**`csm-2day-ethical-hacking`**](https://github.com/jyotiradityagaykwad/csm-2day-ethical-hacking) | `v1.0.0` | GitHub Template repo mapped to the 22-topic Cyber Shadow Matrix college workshop, with 3 offline Python labs (`binary_anding`, `subnet_calc`, `hash_checker`) & automated CI | Python, GitHub Actions |
 | [**`golden-hour-mule-reconstruction`**](https://github.com/jyotiradityagaykwad/golden-hour-mule-reconstruction) | `v3.3.2` | Instant-payment (UPI-style) fraud benchmark, policy simulator, Streamlit replay dashboard & Merkle verifier | Python, scikit-learn |
 
 ```bash
@@ -64,8 +65,8 @@ Delivered through **Cyber Shadow Matrix** (MSME Registered — `UDYAM-MH-14-0198
 
 ### Engineering Standards & Current Focus
 
-- **Engineering discipline:** Every public tool ships with automated CI tests, explicit threat models and honest scope limits, synthetic lab fixtures (zero live customer or victim data), and defensive source-code audit regression tests.
-- **In progress:** Standalone RFC 6962 folder sealer (`dfir-merkle`), Android `MediaStore` verification for `trace-p0 v1.1`, and an open **2-Day Ethical Hacking Workshop GitHub Template** mapped directly to our 22-topic college syllabus.
+- **Engineering discipline:** Automated CI, explicit threat models and honest scope limits, synthetic lab fixtures (zero live victim or customer data), and defensive audit regression tests on every public release.
+- **In progress:** 5-agent defensive security auditor (`csm-audit-agent`), standalone RFC 6962 folder sealer (`dfir-merkle`), Android `MediaStore` verification for `trace-p0 v1.1`, and the main **Cyber Shadow Matrix** website.
 - **Technical stack:** Python, Kali Linux, Node.js, JavaScript, Cryptography (PQC / Web Crypto), GitHub Actions, Docker, LaTeX.
 
 ---
