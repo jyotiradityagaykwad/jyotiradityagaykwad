@@ -36,6 +36,7 @@
 
 | Repository | Version | Scope | Core Stack |
 | :--- | :---: | :--- | :--- |
+| [**`cipherxray`**](https://github.com/jyotiradityagaykwad/cipherxray) | `v1.0.0` | Local cryptanalysis & Boolean-predicate workbench: spectral/ANF/AI analysis, `u <= 4` subset affine-hull peeling solver, Feistel/S-box DDT/LAT checks & local dark-UI | Python, NumPy, JS |
 | [**`ciphervault`**](https://github.com/jyotiradityagaykwad/ciphervault) | `v2.1.0` | Offline hybrid post-quantum file vault (`CVLT2`): `X25519 + ML-KEM-768` (FIPS 203), `Ed25519 + ML-DSA-65` (FIPS 204), `AES-256-GCM`, multi-recipient wrap & tamper-evident audit logs | Python, OpenSSL 3.5+ |
 | [**`pq-cbom-scanner`**](https://github.com/jyotiradityagaykwad/pq-cbom-scanner) | `v1.0.0` | Kali-native PQC inventory CLI scanning source/configs, X.509 bundles, OpenSSH public keys & authorized TLS endpoints to CycloneDX 1.6 CBOM & SARIF 2.1.0 | Python, `cryptography` |
 | [**`trace-p0`**](https://github.com/jyotiradityagaykwad/trace-p0) | `v1.0.1` | Kali-native Android DFIR CLI reconstructing probable local image lineage (`P0 -> P1 -> P2 -> P3`), evidence-driven roadmaps & Ed25519 RFC 6962 sealed reports | Python, Pillow, NumPy |
@@ -66,7 +67,7 @@ Delivered through **Cyber Shadow Matrix** (MSME Registered — `UDYAM-MH-14-0198
 ### Engineering Standards & Current Focus
 
 - **Engineering discipline:** Automated CI, explicit threat models and honest scope limits, synthetic lab fixtures (zero live victim or customer data), and defensive audit regression tests on every public release.
-- **In progress:** 5-agent defensive security auditor (`csm-audit-agent`), standalone RFC 6962 folder sealer (`dfir-merkle`), Android `MediaStore` verification for `trace-p0 v1.1`, and the main **Cyber Shadow Matrix** website.
+- **In progress:** Preparing public releases for unified CI security gate (`cryptogate`), 2FA/OTP auditor (`authaudit-2fa`), read-only recovery suite (`heimdall-recover`), main **Cyber Shadow Matrix** website (`csm-web`), and a SOC detection lab (Sigma rules, KQL/Splunk queries, and alert triage write-ups).
 - **Technical stack:** Python, Kali Linux, Node.js, JavaScript, Cryptography (PQC / Web Crypto), GitHub Actions, Docker, LaTeX.
 
 ---
